@@ -1,0 +1,100 @@
+export const jobs = [
+  {
+    id: 1,
+    title: 'Frontend Developer',
+    company: 'TechNova Solutions',
+    location: 'Lagos, Nigeria',
+    salary: '₦250k - ₦400k',
+    type: 'Full-time',
+    category: 'Technology',
+    level: 'Mid Level',
+    posted: '2 days ago',
+    featured: true,
+    logo: 'T',
+    color: 'bg-blue-100 text-blue-600',
+    description: 'Build modern and responsive web applications using React and JavaScript.'
+  },
+  {
+    id: 2,
+    title: 'UI/UX Designer',
+    company: 'Creative Studio',
+    location: 'Abuja, Nigeria',
+    salary: '₦180k - ₦300k',
+    type: 'Remote',
+    category: 'Design',
+    level: 'Junior',
+    posted: '1 day ago',
+    featured: true,
+    logo: 'C',
+    color: 'bg-purple-100 text-purple-600',
+    description: 'Create beautiful user experiences and intuitive digital interfaces.'
+  },
+  {
+    id: 3,
+    title: 'Digital Marketing Manager',
+    company: 'Growth Africa',
+    location: 'Lagos, Nigeria',
+    salary: '₦200k - ₦350k',
+    type: 'Full-time',
+    category: 'Marketing',
+    level: 'Senior',
+    posted: '3 days ago',
+    featured: false,
+    logo: 'G',
+    color: 'bg-green-100 text-green-600',
+    description: 'Manage digital campaigns and grow the company online presence.'
+  },
+  {
+    id: 4,
+    title: 'Backend Developer',
+    company: 'CodeBase Africa',
+    location: 'Remote',
+    salary: '₦300k - ₦500k',
+    type: 'Remote',
+    category: 'Technology',
+    level: 'Mid Level',
+    posted: '4 days ago',
+    featured: true,
+    logo: 'C',
+    color: 'bg-orange-100 text-orange-600',
+    description: 'Develop scalable APIs and backend services using modern technologies.'
+  },
+  {
+    id: 5,
+    title: 'Customer Support Officer',
+    company: 'Swift Services',
+    location: 'Port Harcourt, Nigeria',
+    salary: '₦120k - ₦200k',
+    type: 'Full-time',
+    category: 'Customer Service',
+    level: 'Entry Level',
+    posted: '5 days ago',
+    featured: false,
+    logo: 'S',
+    color: 'bg-pink-100 text-pink-600',
+    description: 'Help customers resolve issues and provide excellent customer service.'
+  },
+  {
+    id: 6,
+    title: 'Data Analyst',
+    company: 'Insight Analytics',
+    location: 'Remote',
+    salary: '₦250k - ₦450k',
+    type: 'Contract',
+    category: 'Technology',
+    level: 'Mid Level',
+    posted: '6 days ago',
+    featured: false,
+    logo: 'I',
+    color: 'bg-cyan-100 text-cyan-600',
+    description: 'Analyze business data and generate useful reports and insights.'
+  }
+];
+
+export const categories = [
+  'All Jobs',
+  'Technology',
+  'Design',
+  'Marketing',
+  'Customer Service'
+];
