@@ -1,0 +1,86 @@
+
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap");
+
+@import "tailwindcss";
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #f5f2eb;
+  background: #101827;
+
+  --navy: #101827;
+  --navy-light: #1b293b;
+  --gold: #d6b56d;
+  --cream: #f5f2eb;
+  --muted: #a8b0bb;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  padding-top: 88px;
+  background: var(--navy);
+}
+
+body,
+button,
+input,
+textarea,
+select {
+  font-family: "DM Sans", sans-serif;
+}
+
+button,
+input,
+textarea,
+select {
+  font-size: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+::selection {
+  color: var(--navy);
+  background: var(--gold);
+}
+
+@media (max-width: 1000px) {
+  body {
+    padding-top: 78px;
+  }
+}
+
+@media (max-width: 650px) {
+  body {
+    padding-top: 72px;
+  }
+}
